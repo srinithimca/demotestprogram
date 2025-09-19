@@ -1,2 +1,1 @@
-# demotestprogram
-A clean, beginner‑friendly HTML page that demonstrates semantic structure with headings, text, lists, links, images, and a simple form.
+this is the second tag in the basic html series and this is the important one to learn
